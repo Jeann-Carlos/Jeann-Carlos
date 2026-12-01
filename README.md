@@ -19,7 +19,7 @@ IT Infrastructure & Systems Specialist in Puerto Rico. I run virtualization, bac
 
 - [AECC-2023-Radius-System](https://github.com/Jeann-Carlos/AECC-2023-Radius-System): FreeRADIUS and Pi-hole network access portal for UPR's computer science student association.
 - [RsyncOverVpnWebsite](https://github.com/Jeann-Carlos/RsyncOverVpnWebsite): secure remote access to restricted networks with OpenVPN and scheduled rsync.
-- [ExercisingProtectionPractices](https://github.com/Jeann-Carlos/ExercisingProtectionPractices): MIT 6.858 labs on privilege separation, sandboxing, and buffer-overflow exploits.
+- [ExercisingProtectionPractices](https://github.com/Jeann-Carlos/ExercisingProtectionPractices): MIT 6.858 labs: buffer-overflow exploits and fixes in a C web server, and privilege separation in a chroot jail.
 
 ## Contact
 
